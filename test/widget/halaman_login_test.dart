@@ -42,6 +42,9 @@ void main() {
     expect(sandi, findsOneWidget);
     expect(find.widgetWithText(FilledButton, 'Masuk'), findsOneWidget);
   });
+  test('test sengaja gagal untuk D2', () {
+  expect(1, 2);
+});
 
   testWidgets('validasi muncul saat form kosong dikirim', (tester) async {
     await tester.pumpWidget(buatApp());
